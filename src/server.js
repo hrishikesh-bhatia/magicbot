@@ -16,7 +16,9 @@ const app = express(); // <-- you forgot this line
 
 // Middleware
 app.use(express.json());
-
+app.get("/", (req, res) => {
+  res.status(200).send("🚀 Vera Bot first one initial is Live and Operational");
+});
 // Routes
 app.use("/test", testRoute);
 app.use("/v1", healthRoute);
